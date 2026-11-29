@@ -1,0 +1,5 @@
+["dataset"]
+"corpus" = "../../data/processed/financebench/v2/corpus.jsonl"
+"queries" = "../../data/processed/financebench/v2/queries.jsonl"
+"query_limit" = 50
+"seed" = 42

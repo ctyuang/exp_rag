@@ -1,0 +1,8 @@
+["encoder"]
+"provider" = "sentence_transformers"
+"model" = "intfloat/multilingual-e5-small"
+"device" = "cpu"
+"batch_size" = 16
+"max_seq_length" = 512
+"query_prompt" = "query: "
+"document_prompt" = "passage: "

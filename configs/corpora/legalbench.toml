@@ -1,0 +1,6 @@
+[dataset]
+corpus = "../../data/processed/legalbench/v1/corpus.jsonl"
+queries = "../../data/processed/legalbench/v1/queries.jsonl"
+query_ids_file = "../query_sets/legalbench-pilot-v1.json"
+query_limit = 50
+seed = 42

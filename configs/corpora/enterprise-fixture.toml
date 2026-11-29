@@ -1,0 +1,4 @@
+[dataset]
+corpus = "../../examples/enterprise/corpus.jsonl"
+queries = "../../examples/enterprise/queries.jsonl"
+seed = 42

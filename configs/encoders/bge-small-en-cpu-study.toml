@@ -1,0 +1,10 @@
+["encoder"]
+"provider" = "sentence_transformers"
+"model" = "BAAI/bge-small-en-v1.5"
+"device" = "cpu"
+"batch_size" = 16
+"max_seq_length" = 512
+"query_prompt" = "Represent this sentence for searching relevant passages: "
+"document_prompt" = ""
+"cpu_threads" = 2
+"local_files_only" = true

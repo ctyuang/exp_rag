@@ -1,0 +1,7 @@
+["suite"]
+"id" = "lecardv2-methods-v1"
+"profile" = "../profiles/cpu-study-zh-v1.toml"
+"corpora" = ["../corpora/lecardv2.toml"]
+"encoders" = ["../encoders/e5-small-lecard-query-windows.toml"]
+"methods" = ["../methods/bm25.toml", "../methods/dense.toml", "../methods/hybrid.toml"]
+"repetitions" = 1

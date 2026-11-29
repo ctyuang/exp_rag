@@ -1,0 +1,6 @@
+include = [
+  "../profiles/baseline-v1.toml",
+  "../corpora/legalbench.toml",
+  "../encoders/bge-small-en.toml",
+  "../methods/dense.toml",
+]

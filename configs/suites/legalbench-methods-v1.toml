@@ -1,0 +1,7 @@
+[suite]
+id = "legalbench-methods-v1"
+profile = "../profiles/baseline-v1.toml"
+methods = ["../methods/dense.toml", "../methods/bm25.toml", "../methods/hybrid.toml"]
+corpora = ["../corpora/legalbench.toml"]
+encoders = ["../encoders/bge-small-en.toml"]
+repetitions = 1

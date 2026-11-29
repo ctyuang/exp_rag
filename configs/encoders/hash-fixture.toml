@@ -1,0 +1,3 @@
+[encoder]
+provider = "hash"
+dimension = 256

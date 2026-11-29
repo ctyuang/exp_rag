@@ -1,0 +1,12 @@
+.venv/
+__pycache__/
+*.egg-info/
+.env
+data/
+outputs/
+.cache/
+*.db
+
+artifacts/
+reports/
+*:Zone.Identifier

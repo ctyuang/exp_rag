@@ -1,0 +1,7 @@
+[suite]
+id = "offline-smoke"
+profile = "../profiles/offline-v1.toml"
+methods = ["../methods/dense.toml", "../methods/bm25.toml", "../methods/hybrid.toml"]
+corpora = ["../corpora/enterprise-fixture.toml"]
+encoders = ["../encoders/hash-fixture.toml"]
+repetitions = 1

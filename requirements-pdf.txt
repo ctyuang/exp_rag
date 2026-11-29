@@ -1,0 +1,3 @@
+# Offline PDF-to-text import support; not needed to serve an already normalized corpus.
+# PyMuPDF is distributed under AGPL-3.0 / commercial licensing by its publisher.
+-e .[pdf]

@@ -1,0 +1,41 @@
+# Small frozen English encoder for LegalBench-RAG on a CPU-only laptop.
+[dataset]
+corpus = "../data/legalbench/corpus.jsonl"
+queries = "../data/legalbench/queries.jsonl"
+query_limit = 50
+seed = 42
+
+[chunking]
+mode = "tokens"
+# Total input budget includes document prompt and special tokens.
+size_tokens = 256
+overlap_tokens = 32
+
+[encoder]
+provider = "sentence_transformers"
+model = "BAAI/bge-small-en-v1.5"
+device = "cpu"
+batch_size = 16
+max_seq_length = 512
+query_prompt = "Represent this sentence for searching relevant passages: "
+document_prompt = ""
+
+[retrieval]
+backend = "exact"
+methods = ["dense", "bm25", "hybrid"]
+ks = [5, 10, 20]
+candidate_k = 50
+context_top_k = 10
+rrf_constant = 60
+
+[generation]
+enabled = false
+context_max_chars = 12000
+base_url = "https://api.deepseek.com"
+model = "deepseek-flash"
+api_key_env = "DEEPSEEK_API_KEY"
+require_api_key = true
+thinking = false
+max_tokens = 512
+temperature = 0
+timeout_seconds = 120

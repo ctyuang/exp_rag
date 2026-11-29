@@ -1,0 +1,5 @@
+include = ["baseline-v1.toml"]
+
+[chunking.tokenizer]
+model = "intfloat/multilingual-e5-small"
+document_prompt = "passage: "

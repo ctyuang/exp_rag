@@ -1,0 +1,2 @@
+# Dataset conversion extras (PDF and Parquet); runtime requirements stay separate.
+-e .[embeddings,pdf,datasets]

@@ -1,0 +1,6 @@
+["encoder"]
+"provider" = "sentence_transformers"
+"model" = "BAAI/bge-m3"
+"batch_size" = 16
+"query_prompt" = ""
+"document_prompt" = ""

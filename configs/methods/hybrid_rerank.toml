@@ -1,0 +1,6 @@
+[retrieval]
+methods = ["hybrid_rerank"]
+
+[reranker]
+model = "BAAI/bge-reranker-v2-m3"
+device = "cpu"

@@ -1,0 +1,20 @@
+[chunking]
+mode = "characters"
+size_chars = 180
+overlap_chars = 30
+
+[retrieval]
+backend = "exact"
+ks = [5, 10, 20]
+candidate_k = 50
+context_top_k = 10
+rrf_constant = 60
+
+[generation]
+enabled = false
+context_max_chars = 12000
+
+[artifacts]
+enabled = true
+root = "../../artifacts"
+checkpoint_chunks = 2

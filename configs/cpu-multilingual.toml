@@ -1,0 +1,41 @@
+# One shared frozen encoder for English and Chinese; default corpus is English LegalBench.
+# Set dataset paths to your normalized Chinese/bilingual data for that study.
+[dataset]
+corpus = "../data/legalbench/corpus.jsonl"
+queries = "../data/legalbench/queries.jsonl"
+query_limit = 50
+seed = 42
+
+[chunking]
+mode = "tokens"
+size_tokens = 256
+overlap_tokens = 32
+
+[encoder]
+provider = "sentence_transformers"
+model = "intfloat/multilingual-e5-small"
+device = "cpu"
+batch_size = 16
+max_seq_length = 512
+query_prompt = "query: "
+document_prompt = "passage: "
+
+[retrieval]
+backend = "exact"
+methods = ["dense", "bm25", "hybrid"]
+ks = [5, 10, 20]
+candidate_k = 50
+context_top_k = 10
+rrf_constant = 60
+
+[generation]
+enabled = false
+context_max_chars = 12000
+base_url = "https://api.deepseek.com"
+model = "deepseek-flash"
+api_key_env = "DEEPSEEK_API_KEY"
+require_api_key = true
+thinking = false
+max_tokens = 512
+temperature = 0
+timeout_seconds = 120

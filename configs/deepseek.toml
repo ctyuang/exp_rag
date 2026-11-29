@@ -1,0 +1,42 @@
+# A one-question hosted-generation pilot over synthetic documents.
+# Install the embeddings extra and set DEEPSEEK_API_KEY before running.
+[dataset]
+corpus = "../examples/enterprise/corpus.jsonl"
+queries = "../examples/enterprise/queries.jsonl"
+query_limit = 1
+seed = 42
+
+[chunking]
+mode = "tokens"
+size_tokens = 256
+overlap_tokens = 32
+
+[encoder]
+provider = "sentence_transformers"
+model = "intfloat/multilingual-e5-small"
+device = "cpu"
+batch_size = 16
+max_seq_length = 512
+query_prompt = "query: "
+document_prompt = "passage: "
+# revision = "<verified Hugging Face commit>"
+
+[retrieval]
+backend = "exact"
+methods = ["dense"]
+ks = [1, 3, 5]
+candidate_k = 10
+context_top_k = 3
+
+[generation]
+enabled = true
+base_url = "https://api.deepseek.com"
+model = "deepseek-flash"
+api_key_env = "DEEPSEEK_API_KEY"
+require_api_key = true
+# Hold reasoning mode fixed when comparing retrieval methods.
+thinking = false
+context_max_chars = 12000
+max_tokens = 512
+temperature = 0
+timeout_seconds = 120

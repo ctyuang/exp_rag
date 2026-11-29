@@ -1,0 +1,7 @@
+["suite"]
+"id" = "chinese-domains-v1"
+"profile" = "../profiles/cpu-study-zh-v1.toml"
+"corpora" = ["../corpora/cmrc2018.toml", "../corpora/rgb.toml"]
+"encoders" = ["../encoders/e5-small-cpu-study.toml"]
+"methods" = ["../methods/bm25.toml", "../methods/dense.toml", "../methods/hybrid.toml"]
+"repetitions" = 1

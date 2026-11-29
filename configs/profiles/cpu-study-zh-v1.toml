@@ -1,0 +1,12 @@
+"include" = ["cpu-study-en-v1.toml"]
+
+["chunking"]
+
+["chunking"."tokenizer"]
+"provider" = "sentence_transformers"
+"model" = "intfloat/multilingual-e5-small"
+"revision" = "614241f622f53c4eeff9890bdc4f31cfecc418b3"
+"cache_folder" = "/home/ctyuang/work/20261116_exp_rag/.cache/huggingface-http/hub"
+"local_files_only" = true
+"max_seq_length" = 512
+"document_prompt" = "passage: "

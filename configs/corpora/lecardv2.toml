@@ -1,0 +1,5 @@
+["dataset"]
+"corpus" = "../../data/processed/lecardv2/v1/corpus.jsonl"
+"queries" = "../../data/processed/lecardv2/v1/queries.jsonl"
+"query_limit" = 50
+"seed" = 42

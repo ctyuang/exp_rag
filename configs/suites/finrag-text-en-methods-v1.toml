@@ -1,0 +1,7 @@
+["suite"]
+"id" = "finrag-text-en-methods-v1"
+"profile" = "../profiles/cpu-study-en-v1.toml"
+"corpora" = ["../corpora/finrag-text-en.toml"]
+"encoders" = ["../encoders/bge-small-en-cpu-study.toml"]
+"methods" = ["../methods/bm25.toml", "../methods/dense.toml", "../methods/hybrid.toml"]
+"repetitions" = 1

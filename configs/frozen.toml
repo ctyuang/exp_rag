@@ -1,0 +1,50 @@
+[dataset]
+# Import a downloaded LegalBench-RAG archive first; see README.
+corpus = "../data/legalbench/corpus.jsonl"
+queries = "../data/legalbench/queries.jsonl"
+query_limit = 50 # Query-only pilot sample; the full corpus stays in the search space.
+seed = 42
+
+[chunking]
+size_chars = 1000
+overlap_chars = 150
+
+[encoder]
+provider = "sentence_transformers"
+model = "BAAI/bge-m3"
+# Set revision to a verified Hugging Face commit for pinned experiments.
+# revision = "<commit>"
+batch_size = 16
+query_prompt = ""
+document_prompt = ""
+
+[retrieval]
+backend = "exact"
+methods = ["dense", "bm25", "hybrid"]
+ks = [5, 10, 20]
+candidate_k = 50
+context_top_k = 10
+rrf_constant = 60
+
+[generation]
+enabled = false
+context_max_chars = 12000
+# Set enabled = true to add DeepSeek answers to the benchmark run.
+base_url = "https://api.deepseek.com"
+model = "deepseek-flash"
+api_key_env = "DEEPSEEK_API_KEY"
+require_api_key = true
+thinking = false
+max_tokens = 512
+temperature = 0
+timeout_seconds = 120
+
+# To use Milvus: set retrieval.backend = "milvus" and install the milvus extra.
+[milvus]
+uri = "http://localhost:19530"
+# token_env = "MILVUS_TOKEN"
+
+# To add reranking: add "hybrid_rerank" to retrieval.methods.
+# This adapter expects a CrossEncoder-compatible, single-score model.
+[reranker]
+model = "BAAI/bge-reranker-v2-m3"

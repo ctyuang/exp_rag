@@ -1,0 +1,7 @@
+["suite"]
+"id" = "financebench-methods-v1"
+"profile" = "../profiles/cpu-study-en-v1.toml"
+"corpora" = ["../corpora/financebench.toml"]
+"encoders" = ["../encoders/bge-small-en-cpu-study.toml"]
+"methods" = ["../methods/dense.toml", "../methods/bm25.toml", "../methods/hybrid.toml"]
+"repetitions" = 1

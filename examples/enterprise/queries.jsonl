@@ -1,0 +1,6 @@
+{"id":"notice-amendment","text":"How did the executed amendment change Northstar's termination notice period?","language":"en","answers":["From 30 days to 60 days."],"evidence":[{"doc_id":"vendor-agreement","start":27,"end":99},{"doc_id":"vendor-amendment","start":54,"end":142}],"filters":{"status":"executed"}}
+{"id":"approval","text":"Who must approve expenditure above SGD 100,000?","language":"en","answers":["The board."],"evidence":[{"doc_id":"board-policy","start":23,"end":118}]}
+{"id":"leave-zh","text":"员工应提前多久申请年假，需要谁批准？","language":"zh","answers":["提前五个工作日申请，并获得直属经理批准。"],"evidence":[{"doc_id":"hr-handbook-zh","start":5,"end":34}]}
+{"id":"salary-authorized","text":"What is employee E102's monthly base salary?","language":"en","answers":["SGD 8,000"],"evidence":[{"doc_id":"payroll-private","start":16,"end":69}],"groups":["payroll"]}
+{"id":"salary-unauthorized","text":"What is employee E102's monthly base salary?","language":"en","answerable":false}
+{"id":"absent-policy","text":"What is the company's pet insurance allowance?","language":"en","answerable":false}

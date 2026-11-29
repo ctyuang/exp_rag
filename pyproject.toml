@@ -1,0 +1,22 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "enterprise-rag-lab"
+version = "0.1.0"
+description = "Reproducible bilingual retrieval and RAG experiments with frozen encoders"
+requires-python = ">=3.11"
+dependencies = []
+
+[project.optional-dependencies]
+embeddings = ["sentence-transformers>=5,<6"]
+datasets = ["pyarrow>=15,<25"]
+pdf = ["PyMuPDF>=1.26,<2"]
+milvus = ["pymilvus>=2.6,<4"]
+
+[project.scripts]
+raglab = "raglab.cli:main"
+
+[tool.setuptools.packages.find]
+include = ["raglab*"]

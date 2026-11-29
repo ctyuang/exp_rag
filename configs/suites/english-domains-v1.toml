@@ -1,0 +1,7 @@
+["suite"]
+"id" = "english-domains-v1"
+"profile" = "../profiles/cpu-study-en-v1.toml"
+"corpora" = ["../corpora/policyqa.toml", "../corpora/qmsum.toml", "../corpora/tatqa.toml"]
+"encoders" = ["../encoders/bge-small-en-cpu-study.toml"]
+"methods" = ["../methods/dense.toml", "../methods/bm25.toml", "../methods/hybrid.toml"]
+"repetitions" = 1

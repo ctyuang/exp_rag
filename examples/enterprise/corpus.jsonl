@@ -1,0 +1,6 @@
+{"id":"vendor-agreement","text":"Executed vendor agreement. The customer must give 30 days written notice to terminate the services. This agreement applies to Northstar Ltd.","metadata":{"entity":"Northstar","status":"executed","language":"en"}}
+{"id":"vendor-amendment","text":"Executed amendment to the Northstar vendor agreement. Effective 1 July 2026, the termination notice period is changed from 30 days to 60 days.","metadata":{"entity":"Northstar","status":"executed","language":"en"}}
+{"id":"vendor-draft","text":"Draft vendor agreement for Northstar. The proposed termination notice period is 90 days. This draft has not been executed.","metadata":{"entity":"Northstar","status":"draft","language":"en"}}
+{"id":"board-policy","text":"Board approval policy. Expenditure above SGD 100,000 requires approval by the board before a purchase order is issued.","metadata":{"entity":"Northstar","status":"executed","language":"en"}}
+{"id":"hr-handbook-zh","text":"员工手册：员工申请年假须提前五个工作日提交申请，并获得直属经理批准。试用期员工也适用此流程。","metadata":{"entity":"Northstar","status":"executed","language":"zh"}}
+{"id":"payroll-private","text":"Payroll record. Employee E102 has a monthly base salary of SGD 8,000.","metadata":{"entity":"Northstar","status":"executed","language":"en"},"allowed_groups":["payroll"]}

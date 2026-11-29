@@ -1,0 +1,7 @@
+# Pilot sampled before retrieval from fully mapped source-reference examples only.
+["dataset"]
+"corpus" = "../../data/processed/crud/v1/corpus.jsonl"
+"queries" = "../../data/processed/crud/v1/queries.jsonl"
+"query_limit" = 50
+"seed" = 42
+"query_ids_file" = "../query_sets/crud-fully-mapped-pilot-v1.json"
